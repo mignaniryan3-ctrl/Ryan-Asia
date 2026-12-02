@@ -1,0 +1,72 @@
+body {
+    background-color: #121e32;
+    color: white;
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #EDC88A;
+}
+
+h1 {
+    font-style: italic;
+    margin-top: 1.5em;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.sottotitolo {
+    font-size: 1.17em;
+    font-weight: bold;
+    color: #EDC88A;
+}
+
+.fondatori {
+    width: 80%;
+    margin: 1em auto;
+
+    td,
+    th {
+        padding: 20px;
+    }
+
+    .sottotitolo {
+        color: white;
+        font-size: 16px;
+    }
+}
+
+.statistiche {
+    width: 75%;
+    margin: 1em auto;
+    border: 1px solid #EDC88A;
+
+    th,
+    td {
+        text-align: center;
+        border: 1px solid #EDC88A;
+        padding: 12px;
+    }
+
+    th {
+        font-weight: bold;
+    }
+}
+
+.spaziosotto {
+    margin-bottom: 2.5em;
+}
+
+footer {
+    color: #EDC88A;
+}
+
+hr {
+    border-color: #EDC88A;
+    width: 70%;
+}
